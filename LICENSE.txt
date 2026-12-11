@@ -1,0 +1,14 @@
+Alicerce - Copyright (c) 2026 Gaby. All rights reserved.
+
+You MAY:
+- Download and use this mod in your own game.
+- Make your own mod that depends on Alicerce, as long as you tell your users to download Alicerce from
+  its original page (do not include Alicerce's files in your download).
+- Show it in videos, streams and screenshots.
+
+You may NOT, without written permission from the author:
+- Re-upload or redistribute this mod or any of its files (code, images, data), changed or unchanged.
+- Decompile, copy or reuse its code or images in another mod.
+- Sell it or put it behind a paywall.
+
+This mod is provided "as is", without any warranty. Back up your saves before using it.
