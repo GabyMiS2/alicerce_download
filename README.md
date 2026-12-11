@@ -29,7 +29,8 @@ still **work in progress**.
 - **Needs and mood:** hunger, tiredness, mood, courage and friendship, saved per world and per character.
 - **Gathering:** strong companions with an axe or pickaxe in their bag hit trees and rocks near them while
   following you (the drops are yours).
-- Health panel, training dummy (*Ajustes*) and UI themes.
+- Health panel, training dummy (*Ajustes*) and UI themes. To turn on the **Crimson Skulls** theme, type
+  `/alicerce tema caveiras carmesim` in chat (`/alicerce tema` lists the themes).
 
 ## Known limits (waiting on Kiln features)
 - Companions cannot walk to a tree or rock yet; they only gather what is close to them while following.
@@ -46,7 +47,7 @@ thread or on GitHub, not in Kiln's bug-reports channel, since this is not an off
 This is a DLL mod (C#). Only download it from this GitHub page.
 
 ## Credits and AI notice
-Made by Gaby. Code written with the help of AI (Claude). Some UI images were made with AI tools.
+Made by Gaby. Code written with the help of AI (Claude). All images in the mod (UI, themes, fonts and portraits) were made with AI tools.
 Thanks to the Kiln team for the VillagerCombat API and for listening to every request.
 
 See `LICENSE.txt` for what you may and may not do with this mod.
