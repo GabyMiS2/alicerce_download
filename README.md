@@ -39,6 +39,11 @@ still **work in progress**.
 ## Commands (for testing)
 `/alicerce amigo seguir | ficar | voltar | casa | trocar | nivel N | estilo ...` and `/alicerce status`.
 **F8** writes a marker in `kiln.log` so you can tell me when something went wrong.
+Before sharing a log, check it for personal information (your name, folders). Please report bugs in this mod's
+thread or on GitHub, not in Kiln's bug-reports channel, since this is not an official Kiln mod.
+
+## Safety
+This is a DLL mod (C#). Only download it from this GitHub page.
 
 ## Credits and AI notice
 Made by Gaby. Code written with the help of AI (Claude). Some UI images were made with AI tools.
