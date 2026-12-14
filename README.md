@@ -1,4 +1,4 @@
-# Alicerce 0.9.128 (beta): villager companions for Enshrouded
+# Alicerce 0.9.129 (beta): villager companions for Enshrouded
 
 **Alicerce** turns the game's own fighting villagers into companions that travel, fight and gather with you.
 It is a library (dependency) that I am building for my upcoming mod **"Esquecidos por Deus"**, and it is
